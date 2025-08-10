@@ -1,0 +1,62 @@
+
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agente de Aderência — Comercial</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <header class="max-w-5xl mx-auto px-4 py-6">
+    <h1 class="text-2xl md:text-3xl font-bold">Agente de Aderência — Comercial</h1>
+    <p class="text-sm text-slate-600">Análise estruturada de fit técnico, comportamental e cultural.</p>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 pb-16">
+    <section class="grid grid-cols-1 gap-6 md:grid-cols-2">
+      <div class="bg-white rounded-2xl shadow p-5 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-sm font-medium">Nome do candidato</label>
+            <input id="candidato" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-slate-400" placeholder="Ex.: Jenifer Silva">
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Título da vaga</label>
+            <input id="vaga" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-slate-400" placeholder="Ex.: Consultor(a) de Vendas">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium">Descrição completa da vaga</label>
+          <textarea id="descricao" rows="5" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-slate-400" placeholder="Cole aqui a descrição oficial da vaga"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium">Transcrição da entrevista ou currículo</label>
+          <textarea id="relato" rows="8" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-slate-400" placeholder="Cole aqui a transcrição/currículo"></textarea>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <input id="insights" type="checkbox" class="h-4 w-4">
+          <label for="insights" class="text-sm">Incluir insights para próximas entrevistas</label>
+        </div>
+
+        <div class="flex gap-3">
+          <button id="analisarBtn" class="rounded-xl px-4 py-2 bg-slate-900 text-white hover:bg-slate-800 disabled:opacity-50">Analisar</button>
+          <button id="limparBtn" class="rounded-xl px-4 py-2 bg-white border border-slate-300 hover:bg-slate-100">Limpar</button>
+        </div>
+
+        <p class="text-xs text-slate-500">Atenção: não cole chaves de API aqui. A chave fica somente no back-end.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow p-5">
+        <div id="status" class="text-sm text-slate-600">Pronto para analisar.</div>
+        <pre id="saida" class="mt-3 whitespace-pre-wrap text-sm"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
